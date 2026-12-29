@@ -2510,6 +2510,7 @@
     "executionsList.statusRunning": "{status}，持续 {time}",
     "executionsList.statusWaiting": "{status}，直至 {time}",
     "executionsList.statusUnknown": "无法完成",
+    "executionsList.statusUnknownLabel": "状态未知",
     "executionsList.stopExecution": "停止执行",
     "executionsList.success": "成功",
     "executionsList.successRetry": "成功重试",
